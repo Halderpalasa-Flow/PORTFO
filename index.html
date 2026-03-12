@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halder Palasa - Portfolio IA & Vision</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="conteneur-principal">
+        
+        <header class="en-tete">
+            <h1 class="nom-anime" id="nom-header"></h1>
+            <div class="sous-titre">Ingénieur en Vision par Ordinateur & IA Embarquée</div>
+        </header>
+
+        
+        <section class="section-carrousel">
+            <div class="conteneur-carrousel">
+                <div class="carrousel" id="carrousel">
+                    
+                    
+                    <img src="Halder1.jpg" alt="Photo Halder 1" class="image-carrousel" data-index="0" onerror="this.src='https://via.placeholder.com/800x500/4a90e2/ffffff?text=Photo+1'">
+                    <img src="Halder2.jpg" alt="Photo Halder 2" class="image-carrousel" data-index="1" onerror="this.src='https://via.placeholder.com/800x500/50c878/ffffff?text=Photo+2'">
+                    <img src="Halder3.jpg" alt="Photo Halder 3" class="image-carrousel" data-index="2" onerror="this.src='https://via.placeholder.com/800x500/e74c3c/ffffff?text=Photo+3'">
+                    <img src="Halder4.jpg" alt="Photo Halder 4" class="image-carrousel" data-index="3" onerror="this.src='https://via.placeholder.com/800x500/f39c12/ffffff?text=Photo+4'">
+                </div>
+                <div class="overlay-carrousel">
+                    <div class="icone-carrousel"><i class="fas fa-robot"></i></div>
+                    <div class="icone-carrousel"><i class="fas fa-eye"></i></div>
+                    <div class="icone-carrousel"><i class="fas fa-microchip"></i></div>
+                    <div class="icone-carrousel"><i class="fas fa-brain"></i></div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="section-competences">
+            <h2 class="titre-section">Expertises Techniques</h2>
+            <div class="grille-competences">
+                
+                <div class="carte-competence">
+                    <div class="icone-competence"><i class="fas fa-eye"></i></div>
+                    <h3>Vision par Ordinateur</h3>
+                    <p>OpenCV, YOLO, MediaPipe, Détection d'objets, Segmentation, Reconnaissance faciale</p>
+                    <div class="tags-competence">
+                        <span class="tag">OpenCV</span>
+                        <span class="tag">YOLOv8</span>
+                        <span class="tag">TensorFlow</span>
+                    </div>
+                </div>
+
+                
+                <div class="carte-competence">
+                    <div class="icone-competence"><i class="fas fa-brain"></i></div>
+                    <h3>Intelligence Artificielle</h3>
+                    <p>Deep Learning, Réseaux neuronaux, NLP, Transformers, Modèles pré-entraînés</p>
+                    <div class="tags-competence">
+                        <span class="tag">PyTorch</span>
+                        <span class="tag">Keras</span>
+                        <span class="tag">Hugging Face</span>
+                    </div>
+                </div>
+
+                
+                <div class="carte-competence">
+                    <div class="icone-competence"><i class="fas fa-microchip"></i></div>
+                    <h3>Systèmes Embarqués</h3>
+                    <p>Raspberry Pi, Arduino, STM32, FPGA, Optimisation temps réel</p>
+                    <div class="tags-competence">
+                        <span class="tag">RPi</span>
+                        <span class="tag">Arduino</span>
+                        <span class="tag">C++</span>
+                    </div>
+                </div>
+
+                
+                <div class="carte-competence">
+                    <div class="icone-competence"><i class="fas fa-server"></i></div>
+                    <h3>NVIDIA Jetson</h3>
+                    <p>Jetson Nano, Xavier, TX2, CUDA, TensorRT, DeepStream</p>
+                    <div class="tags-competence">
+                        <span class="tag">CUDA</span>
+                        <span class="tag">TensorRT</span>
+                        <span class="tag">DeepStream</span>
+                    </div>
+                </div>
+
+                
+                <div class="carte-competence">
+                    <div class="icone-competence"><i class="fas fa-robot"></i></div>
+                    <h3>Robotique</h3>
+                    <p>ROS, ROS2, Planification de mouvement, Contrôle, Simulation Gazebo</p>
+                    <div class="tags-competence">
+                        <span class="tag">ROS</span>
+                        <span class="tag">Gazebo</span>
+                        <span class="tag">MoveIt</span>
+                    </div>
+                </div>
+
+                
+                <div class="carte-competence">
+                    <div class="icone-competence"><i class="fas fa-industry"></i></div>
+                    <h3>IoT Industriel</h3>
+                    <p>M2M, Protocoles (MQTT, OPC-UA), Capteurs intelligents, Industrie 4.0</p>
+                    <div class="tags-competence">
+                        <span class="tag">MQTT</span>
+                        <span class="tag">Node-RED</span>
+                        <span class="tag">LoRa</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="section-projets">
+            <h2 class="titre-section">Projets Réalisés</h2>
+            <div class="grille-projets">
+                
+                <div class="carte-projet">
+                    <div class="contenu-projet">
+                        <h3>Système de Détection Temps Réel</h3>
+                        <p>Application de détection d'objets en temps réel sur Jetson Nano avec YOLOv8 et TensorRT. Optimisation pour 30 FPS.</p>
+                        <div class="tags-projet">
+                            <span class="tag">YOLOv8</span>
+                            <span class="tag">Jetson</span>
+                            <span class="tag">TensorRT</span>
+                            <span class="tag">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="carte-projet">
+                    <div class="contenu-projet">
+                        <h3>Reconnaissance Faciale Embarquée</h3>
+                        <p>Système de reconnaissance faciale sur Raspberry Pi 4 avec caméra. Base de données locale et alerte en temps réel.</p>
+                        <div class="tags-projet">
+                            <span class="tag">OpenCV</span>
+                            <span class="tag">FaceNet</span>
+                            <span class="tag">RPi</span>
+                            <span class="tag">Flask</span>
+                        </div>
+                    </div>
+                </div>
+
+            
+                <div class="carte-projet">
+                    <div class="contenu-projet">
+                        <h3>Drone Autonome avec Vision</h3>
+                        <p>Drone équipé de caméra pour suivi d'objets et évitement d'obstacles utilisant ROS et OpenCV.</p>
+                        <div class="tags-projet">
+                            <span class="tag">ROS</span>
+                            <span class="tag">PX4</span>
+                            <span class="tag">Gazebo</span>
+                            <span class="tag">C++</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="carte-projet">
+                    <div class="contenu-projet">
+                        <h3>Inspection Qualité par IA</h3>
+                        <p>Système de contrôle qualité automatisé pour chaîne de production utilisant la vision industrielle et le deep learning.</p>
+                        <div class="tags-projet">
+                            <span class="tag">Vision</span>
+                            <span class="tag">CNN</span>
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">PLC</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="carte-projet">
+                    <div class="contenu-projet">
+                        <h3>Assistant Visuel IoT</h3>
+                        <p>Caméra intelligente connectée avec analyse en edge computing et alertes sur smartphone via MQTT.</p>
+                        <div class="tags-projet">
+                            <span class="tag">ESP32-CAM</span>
+                            <span class="tag">MQTT</span>
+                            <span class="tag">Edge AI</span>
+                            <span class="tag">Flutter</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="carte-projet">
+                    <div class="contenu-projet">
+                        <h3>Comptage de Personnes Intelligent</h3>
+                        <p>Système de comptage en temps réel pour centres commerciaux avec anonymisation et analytics.</p>
+                        <div class="tags-projet">
+                            <span class="tag">YOLO</span>
+                            <span class="tag">Deep SORT</span>
+                            <span class="tag">Jetson</span>
+                            <span class="tag">Grafana</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="section-contact">
+            <h2 class="titre-section">Me Contacter</h2>
+            <div class="conteneur-contact">
+                
+                <div class="info-contact">
+                    <div class="carte-contact">
+                        <i class="fas fa-phone-alt"></i>
+                        <div class="detail-contact">
+                            <h3>Téléphone</h3>
+                            <p><a href="tel:+243974559219">+243 97 455 91 19</a></p>
+                            <small>Disponible 7j/7 de 9h à 19h</small>
+                        </div>
+                    </div>
+
+                    <div class="carte-contact">
+                        <i class="fas fa-envelope"></i>
+                        <div class="detail-contact">
+                            <h3>Email</h3>
+                            <p><a href="mailto:halderpalasa0@email.com">halderpalasa0@email.com</a></p>
+                            <small>Réponse sous 24h</small>
+                        </div>
+                    </div>
+
+                    <div class="carte-contact">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="detail-contact">
+                            <h3>Ville</h3>
+                            <p>L'shi, RD Congo</p>
+                            <small>Disponible pour missions en remote</small>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="formulaire-contact">
+                    <h3>Envoyez-moi un message</h3>
+                    <form id="formContact" onsubmit="return envoyerMessage(event)">
+                        <div class="groupe-champ">
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                        </div>
+                        <div class="groupe-champ">
+                            <input type="email" id="email" name="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="groupe-champ">
+                            <input type="text" id="sujet" name="sujet" placeholder="Sujet" required>
+                        </div>
+                        <div class="groupe-champ">
+                            <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+                        </div>
+                        <button type="submit" class="bouton-envoyer">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        
+        <footer class="pied-page">
+            <div class="reseaux-sociaux">
+                <a href="#" class="icone-reseau"><i class="fab fa-github"></i></a>
+                <a href="#" class="icone-reseau"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="icone-reseau"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="icone-reseau"><i class="fab fa-researchgate"></i></a>
+                <a href="#" class="icone-reseau"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="copyright">
+                <i class="far fa-copyright"></i> 2026 Halder Palasa Informaticien - Ingénieur Vision & IA Embarquée
+            </div>
+        </footer>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
